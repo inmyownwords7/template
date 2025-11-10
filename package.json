@@ -1,0 +1,16 @@
+{
+  "name": "templaterepo",
+  "version": "1.0.0",
+  "description": "",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "test": "vitest run --reporter=default --reporter=junit --outputFile=reports/junit.xml"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.0",
+    "typescript": "^5.5.3",
+    "vitest": "^4.0.8"
+  },
+  "private": true
+}

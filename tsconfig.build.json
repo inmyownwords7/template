@@ -1,0 +1,18 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "module": "commonjs",           // Apps Script-compatible when bundled/flattened
+    "moduleResolution": "Node",     // avoid Vite/Bundler resolution in emitted code
+    "target": "ES2019",
+    "lib": ["es2019"],
+    "outDir": "build",
+    "noEmitOnError": true,
+    "declaration": false,
+    "sourceMap": false,
+    "types": ["google-apps-script"], // drop vitest/node/vite types from emitted build
+    "baseUrl": ".",
+    "paths": {}                      // no path mapping in the emitted build
+  },
+  "include": ["src/**/*.ts"],
+  "exclude": ["tests", "build", "dist"]
+}
